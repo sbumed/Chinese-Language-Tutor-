@@ -1,0 +1,7 @@
+{
+  "name": "Chinese Language Tutor รัชยา",
+  "description": "An advanced AI-powered web application for Thai speakers learning Chinese. It features a conversational chatbot, real-time voice conversations with Gemini Live, pronunciation coaching with transcription and feedback, an AI image generator for visual learning, and a 'Thinking Mode' for complex linguistic queries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
